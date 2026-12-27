@@ -350,3 +350,13 @@ h3 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Percival Studio responsive refinement */
+:root{--max:1800px;--pad:clamp(16px,3.5vw,64px)}
+.hero{background:radial-gradient(ellipse at 85% 25%,rgba(162,14,24,.22),transparent 55%);position:relative}
+.hero-grid{gap:clamp(20px,4vw,64px)}.hero-grid>div:first-child{text-align:center}.hero h1{max-width:15ch;margin-inline:auto;font-size:clamp(3rem,9vw,10rem)}.hero .lead{margin-inline:auto}.hero .cta-row{justify-content:center}
+.concept{background:linear-gradient(145deg,rgba(162,14,24,.09),transparent 65%);min-width:0}.concept p{max-width:45ch}
+.closing{text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(162,14,24,.15),transparent 65%)}.closing h2,.closing p{margin-inline:auto}.closing .cta-row{justify-content:center}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:520px){.nav{flex-wrap:wrap;gap:8px}.nav-links{flex-wrap:wrap}.hero h1{font-size:clamp(2.7rem,11vw,4rem)}}
+@media(min-width:761px) and (max-width:1000px){.concepts{grid-template-columns:repeat(2,minmax(0,1fr))}.concept+.concept{border-left:0}.concept{border-bottom:1px solid var(--line)}}
